@@ -15,6 +15,6 @@ I studied Computer Science and AI at Thebes Academy and graduated second in my c
 
 ## Say hello
 
-I'm looking for an AI engineering role. The easiest way to reach me is LinkedIn.
+The easiest way to reach me is LinkedIn.
 
 <a href="https://www.linkedin.com/in/rahmasaber1"><img src="icons/linkedin.svg" width="32" height="32" alt="Rahma Saber on LinkedIn"></a>
